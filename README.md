@@ -4,14 +4,9 @@
 
 ## 样张
 
-![样例一](docs/sample-1.png)
+![样张](docs/sample.png)
 
-![样例二](docs/sample-2.png)
-
-完整样张见 [layout.pdf](layout.pdf)，共 5 页，包含两个样例：
-
-- 样例一：以连续段落为主，标题不编号。
-- 样例二：标题分级编号，图表较多。
+完整样张见 [layout.pdf](layout.pdf)，共 3 页，包含分级标题、列表、图表和表格。
 
 ## 文件
 
